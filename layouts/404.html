@@ -1,0 +1,14 @@
+{{ define "main" }}
+<section class="page-head">
+  <h1>Page not found</h1>
+  <p>Sorry, that page doesn't exist or has moved.</p>
+</section>
+<section class="section" style="text-align:center">
+  <p style="margin-bottom:24px;color:var(--slate-500)">Try browsing our latest guides instead.</p>
+  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+    <a class="page-btn" href="{{ "/" | relURL }}">Back to home</a>
+    <a class="page-btn" href="{{ "/guides/" | relURL }}">All guides</a>
+    <a class="page-btn" href="{{ "/games/" | relURL }}">Browse by game</a>
+  </div>
+</section>
+{{ end }}

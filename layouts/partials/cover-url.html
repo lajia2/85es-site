@@ -1,0 +1,10 @@
+{{- /* 返回文章封面 URL：优先 frontmatter 的 cover，否则按文件名推断 static/images/covers/<slug>.png；文件不存在则返回空串 */ -}}
+{{- $u := "" -}}
+{{- if .File -}}
+  {{- $rel := printf "static/images/covers/%s.png" .File.ContentBaseName -}}
+  {{- if fileExists $rel -}}
+    {{- $u = printf "/images/covers/%s.png" .File.ContentBaseName | relURL -}}
+  {{- end -}}
+{{- end -}}
+{{- with .Params.cover -}}{{- $u = . | relURL -}}{{- end -}}
+{{- return $u -}}

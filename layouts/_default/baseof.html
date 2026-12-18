@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="{{ .Site.Params.themeColor }}">
+  <link rel="icon" type="image/svg+xml" href="{{ "/favicon.svg" | relURL }}">
+
+  {{- $siteTitle := .Site.Title -}}
+  {{- $siteDesc := .Site.Params.description -}}
+  {{- $title := .Title -}}
+  {{- $desc := .Description -}}
+  {{- $isArticle := .IsPage -}}
+  {{- if eq .Kind "404" -}}{{- $title = "Page Not Found" -}}{{- $desc = printf "The page you are looking for could not be found on %s. Browse our game guides instead." $siteTitle -}}{{- end -}}
+
+  {{- if .IsHome -}}
+    {{- $title = printf "%s - Game Guides, Walkthroughs & Tips" $siteTitle -}}
+    {{- $desc = $siteDesc -}}
+  {{- else if not $desc -}}
+    {{- if .IsPage -}}
+      {{- $desc = .Summary -}}
+    {{- else -}}
+      {{- $desc = printf "%s - %s" .Title $siteDesc -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- $fullTitle := $title -}}
+  {{- if not .IsHome -}}
+    {{- $fullTitle = printf "%s | %s" $title $siteTitle -}}
+  {{- end -}}
+
+  {{- /* 文章封面图：只有文件真实存在才使用，避免 og:image / Article.image 指向 404 */ -}}
+  {{- $coverRel := "" -}}
+  {{- $coverURL := "" -}}
+  {{- if and .IsPage .File -}}
+    {{- $coverRel = printf "static/images/covers/%s.png" .File.ContentBaseName -}}
+    {{- $coverURL = printf "/images/covers/%s.png" .File.ContentBaseName -}}
+  {{- end -}}
+  {{- $ogImage := .Site.Params.ogImage -}}
+  {{- if and $coverRel (fileExists $coverRel) -}}{{- $ogImage = $coverURL -}}{{- end -}}
+  {{- with .Params.cover }}{{ $ogImage = . }}{{ end -}}
+  {{- /* 栏目页用各自板块的分享图，不再统一退回全站默认图 */ -}}
+  {{- if or (eq .Kind "section") (eq .Kind "taxonomy") -}}
+    {{- with .Section -}}
+      {{- $secRel := printf "static/images/sections/%s.png" . -}}
+      {{- if fileExists $secRel -}}{{- $ogImage = printf "/images/sections/%s.png" . -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if eq .Kind "term" -}}
+    {{- $t := path.Base .RelPermalink -}}
+    {{- $hubRel := printf "static/images/hubs/%s.png" $t -}}
+    {{- if fileExists $hubRel -}}{{- $ogImage = printf "/images/hubs/%s.png" $t -}}{{- end -}}
+  {{- end -}}
+  {{- $ogImageAbs := $ogImage | absURL -}}
+
+  {{- /* Google 官方 robots 参数：不限制摘要长度、允许大图预览、允许视频预览；不用 nosnippet，以免阻止 AI 概览引用 */ -}}
+  {{- $robots := "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" -}}
+  {{- $k := .Kind -}}
+  {{- if or (eq $k "home") (eq $k "section") (eq $k "taxonomy") (eq $k "term") -}}
+    {{- with .Paginator -}}
+      {{- if gt .PageNumber 1 -}}{{- $robots = "noindex, follow" -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if eq $k "404" -}}{{- $robots = "noindex, nofollow" -}}{{- end -}}
+
+  <title>{{ $fullTitle }}</title>
+  <meta name="description" content="{{ $desc }}">
+  <meta name="author" content="{{ .Site.Params.author }}">
+  <meta name="robots" content="{{ $robots }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{- /* Search Console 验证：在 hugo.toml 的 params.googleSiteVerification 填入验证码即生效；也可用 DNS TXT 验证 */ -}}
+  {{- with .Site.Params.googleSiteVerification }}
+  <meta name="google-site-verification" content="{{ . }}">
+  {{- end }}
+
+  <meta property="og:type" content="{{ if $isArticle }}article{{ else }}website{{ end }}">
+  <meta property="og:site_name" content="{{ $siteTitle }}">
+  <meta property="og:title" content="{{ $fullTitle }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ $ogImageAbs }}">
+  <meta property="og:locale" content="{{ .Site.Params.locale }}">
+  {{- if $isArticle }}
+  <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+  {{- /* 只有真实修改日期与发布日不同才输出 modified_time，避免给 Google 虚假的更新信号 */ -}}
+  {{- if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }}
+  <meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
+  {{- end }}
+  {{- with .Params.games }}<meta property="article:section" content="{{ index . 0 }}">{{ end }}
+  {{- end }}
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ $fullTitle }}">
+  <meta name="twitter:description" content="{{ $desc }}">
+  <meta name="twitter:image" content="{{ $ogImageAbs }}">
+
+  <link rel="alternate" type="application/rss+xml" title="{{ $siteTitle }}" href="{{ "/index.xml" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+
+  {{ partial "structured-data.html" . }}
+  {{ partial "analytics.html" . }}
+</head>
+<body>
+  {{ partial "header.html" . }}
+  <main class="container">
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+</body>
+</html>

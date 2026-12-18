@@ -1,0 +1,7 @@
+{{ if or .Paginator.HasPrev .Paginator.HasNext }}
+<nav class="pagination" aria-label="Pagination">
+  {{ with .Paginator.Prev }}<a href="{{ .URL }}" class="page-btn">&larr; Newer</a>{{ end }}
+  <span class="page-info">Page {{ .Paginator.PageNumber }} of {{ .Paginator.TotalPages }}</span>
+  {{ with .Paginator.Next }}<a href="{{ .URL }}" class="page-btn">Older &rarr;</a>{{ end }}
+</nav>
+{{ end }}

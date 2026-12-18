@@ -1,0 +1,24 @@
+{{ define "main" }}
+{{ partial "breadcrumbs.html" . }}
+<section class="page-head">
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p>{{ . }}</p>{{ end }}
+</section>
+
+<section class="section">
+  {{ if eq .Section "games" }}
+    <div class="tag-cloud">
+      {{ range .Pages }}
+        <a class="tag" href="{{ .Permalink }}">{{ .Title }} <span>{{ len .Pages }}</span></a>
+      {{ end }}
+    </div>
+  {{ else }}
+    <div class="card-grid">
+      {{ range .Paginator.Pages }}
+        {{ partial "card.html" . }}
+      {{ end }}
+    </div>
+    {{ partial "pagination.html" . }}
+  {{ end }}
+</section>
+{{ end }}

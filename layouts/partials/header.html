@@ -1,0 +1,14 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{{ "/" | relURL }}">
+      <span class="brand-mark">{{ .Site.Params.brandMark | default "85" }}</span>
+      <span class="brand-text">{{ .Site.Title }}</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="{{ "/games/" | relURL }}"{{ if eq .Section "games" }} class="active"{{ end }}>Games</a>
+      <a href="{{ "/guides/" | relURL }}"{{ if eq .Section "guides" }} class="active"{{ end }}>Guides</a>
+      <a href="{{ "/best/" | relURL }}"{{ if eq .Section "best" }} class="active"{{ end }}>Best</a>
+      <a href="{{ "/resources/" | relURL }}"{{ if eq .Section "resources" }} class="active"{{ end }}>Resources</a>
+    </nav>
+  </div>
+</header>

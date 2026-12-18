@@ -1,0 +1,18 @@
+<article class="card">
+  <a class="card-link" href="{{ .Permalink }}">
+    <div class="card-thumb">
+      {{- $cover := partial "cover-url.html" . -}}
+      {{- if $cover }}
+        <img src="{{ $cover }}" alt="{{ .Title }}" width="1200" height="675" loading="lazy">
+      {{- else }}
+        <span class="thumb-placeholder">{{ with index .Params.games 0 }}{{ . }}{{ else }}Guide{{ end }}</span>
+      {{- end }}
+    </div>
+    <div class="card-body">
+      {{ with .Params.games }}<span class="card-cat">{{ index . 0 }}</span>{{ end }}
+      <h3>{{ .Title }}</h3>
+      <p>{{ .Summary | plainify }}</p>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+    </div>
+  </a>
+</article>

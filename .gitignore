@@ -1,0 +1,7 @@
+/public/
+/.scratch/
+.hugo_build.lock
+/resources/_gen/
+
+# WorkBuddy project data (not site content)
+.workbuddy/

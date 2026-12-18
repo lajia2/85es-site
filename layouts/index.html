@@ -1,0 +1,100 @@
+{{ define "main" }}
+<div class="home-page">
+
+  {{/* Hero: new indie game decision site */}}
+  <section class="tool-hero">
+    <span class="kicker">New PC indie games, answered</span>
+    <h1>Is it worth your money? Straight answers on the newest PC indie games.</h1>
+    <p>Buy-or-pass breakdowns, first-week starts and the systems that actually matter — verified against official sources, not guesswork.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ "/games/" | relURL }}">Browse games</a>
+      <a class="btn" href="{{ "/best/" | relURL }}">Buy-or-pass picks</a>
+    </div>
+  </section>
+
+  {{/* Start by game */}}
+  {{- $games := sort (where site.RegularPages "Section" "games") "Date" "desc" -}}
+  {{- $allGuides := where site.RegularPages "Section" "guides" -}}
+  <section class="hubs">
+    <div class="block-head">
+      <h2>Start by game</h2>
+      <a class="see-all" href="{{ "/games/" | relURL }}">All games &rarr;</a>
+    </div>
+    <div class="hub-grid">
+      {{ range $games }}
+      {{- $hubCover := "" -}}
+      {{- with .Params.game -}}
+        {{- $slug := lower (replace (replace . ":" "") " " "-") -}}
+        {{- $slug = replace $slug "--" "-" -}}
+        {{- $hubRel := printf "static/images/hubs/%s.webp" $slug -}}
+        {{- if fileExists $hubRel -}}{{- $hubCover = printf "/images/hubs/%s.webp" $slug | relURL -}}{{- end -}}
+      {{- end -}}
+      {{- $gameName := .Params.game -}}
+      {{- $guideCount := 0 -}}
+      {{- if $gameName -}}
+        {{- range where $allGuides "Params.games" "intersect" (slice $gameName) -}}{{- $guideCount = add $guideCount 1 -}}{{- end -}}
+      {{- end -}}
+      <a class="hub" href="{{ .Permalink }}">
+        <div class="hub-media">
+          {{- if $hubCover }}<img src="{{ $hubCover }}" alt="{{ .Title }}" width="1200" height="675" loading="lazy">{{- end }}
+          <span class="hub-sheen"></span>
+        </div>
+        <div class="hub-body">
+          <h3>{{ .Title }}</h3>
+          <div class="hub-meta">
+            {{- with .Params.genre }}<span class="hub-genre">{{ . }}</span>{{ end -}}
+            <span class="hub-count">{{ $guideCount }} guide{{ if ne $guideCount 1 }}s{{ end }}</span>
+            {{- with .Params.lastVerified }}<span class="hub-verified">Verified {{ . }}</span>{{ end -}}
+          </div>
+        </div>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+
+  {{/* Buy-or-pass decisions */}}
+  {{- $best := sort (where site.RegularPages "Section" "best") "Date" "desc" -}}
+  {{ if $best }}
+  <section>
+    <div class="block-head">
+      <h2>Buy-or-pass decisions</h2>
+      <a class="see-all" href="{{ "/best/" | relURL }}">All decision guides &rarr;</a>
+    </div>
+    <div class="card-grid">
+      {{ range first 6 $best }}{{ partial "card.html" . }}{{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  {{/* Recently verified guides */}}
+  {{- $guides := sort (where site.RegularPages "Section" "guides") "Date" "desc" -}}
+  <section>
+    <div class="block-head">
+      <h2>Recently verified guides</h2>
+      <a class="see-all" href="{{ "/guides/" | relURL }}">All guides &rarr;</a>
+    </div>
+    <div class="card-grid">
+      {{ range first 6 $guides }}{{ partial "card.html" . }}{{ end }}
+    </div>
+  </section>
+
+  {{/* Browse by category */}}
+  <section class="widget">
+    <h2 class="widget-title">Browse by category</h2>
+    <ul class="game-list">
+      <li><a href="{{ "/games/" | relURL }}"><span class="game-dot"></span><span class="game-name">Games A&ndash;Z</span></a></li>
+      <li><a href="{{ "/guides/" | relURL }}"><span class="game-dot"></span><span class="game-name">Walkthroughs &amp; guides</span></a></li>
+      <li><a href="{{ "/best/" | relURL }}"><span class="game-dot"></span><span class="game-name">Buy-or-pass decisions</span></a></li>
+      <li><a href="{{ "/resources/verification-log/" | relURL }}"><span class="game-dot"></span><span class="game-name">Verification log</span></a></li>
+    </ul>
+  </section>
+
+  {{/* Editorial policy */}}
+  <section class="widget widget-dark">
+    <h2 class="widget-title">How we cover new releases</h2>
+    <p>Every page answers a real buying or starting question, checked against official sources and dated so you know how current it is. We focus on new PC indie releases with little reliable coverage — not recycled wiki entries.</p>
+    <a class="widget-link" href="{{ "/resources/about/" | relURL }}">Editorial policy &rarr;</a>
+  </section>
+
+</div>
+{{ end }}

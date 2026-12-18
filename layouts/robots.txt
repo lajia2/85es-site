@@ -1,0 +1,5 @@
+# Pagination pages are handled by noindex,follow meta robots; keep them crawlable.
+User-agent: *
+Allow: /
+
+Sitemap: {{ "sitemap.xml" | absURL }}

@@ -1,0 +1,12 @@
+{{- /* 正文内嵌真实游戏截图：src / alt / caption 必填，credit 默认取 frontmatter 的 imageCredit */ -}}
+{{- $src := .Get "src" -}}
+{{- $alt := .Get "alt" -}}
+{{- $cap := .Get "caption" -}}
+{{- $credit := .Get "credit" -}}
+{{- if not $credit -}}{{- $credit = .Page.Params.imageCredit -}}{{- end -}}
+{{- if not $credit -}}{{- $credit = "Screenshot via Steam storefront" -}}{{- end -}}
+{{- $loading := .Get "loading" | default "eager" -}}
+<figure class="article-figure">
+  <img src="{{ $src | relURL }}" alt="{{ $alt }}" width="1200" height="675" loading="{{ $loading }}">
+  <figcaption>{{ with $cap }}{{ . }} {{ end }}<span class="figure-credit">{{ $credit }}</span></figcaption>
+</figure>

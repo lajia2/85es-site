@@ -1,0 +1,36 @@
+baseURL = "https://85es.com/"
+title = "85ES"
+enableRobotsTXT = true
+enableGitInfo = false
+summaryLength = 30
+disableHugoGeneratorInject = true
+
+[pagination]
+  pagerSize = 12
+
+[params]
+  description = "Straight answers on new PC indie games: is it worth your money, what the opening loop looks like, and which systems actually matter."
+  author = "85ES"
+  brandMark = "85"
+  locale = "en_US"
+  themeColor = "#12304f"
+  ogImage = "/images/og-default.png"
+  gaTrackingID = ""
+  googleSiteVerification = ""
+
+[taxonomies]
+  game = "games"
+  category = "categories"
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML", "RSS"]
+
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.5
+
+[markup.goldmark.renderer]
+  unsafe = true

@@ -1,0 +1,56 @@
+{{ define "main" }}
+{{ partial "breadcrumbs.html" . }}
+<article class="article">
+  <header class="article-head">
+    {{ with .Params.games }}<span class="card-cat">{{ index . 0 }}</span>{{ end }}
+    <h1>{{ .Title }}</h1>
+    <div class="article-meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+      {{ with .Params.author }}<span>by {{ . }}</span>{{ end }}
+      {{ with .Params.updated }}<span>Updated {{ . }}</span>{{ end }}
+    </div>
+    {{- if or .Params.lastVerified .Params.platform .Params.version -}}
+    <div class="verified-meta">
+      {{ with .Params.lastVerified }}<span class="verified-badge">Verified {{ . }}</span>{{ end }}
+      {{ with .Params.platform }}<span>{{ . }}</span>{{ end }}
+      {{ with .Params.version }}<span>v{{ . }}</span>{{ end }}
+    </div>
+    {{- end -}}
+  </header>
+
+  {{- /* 文章页不显示顶部大封面：按攻略站惯例（如 PowerPyx）正文直接从文字开始。
+         cover 字段仍用于列表缩略图、og:image 与 Article 结构化数据，不在正文顶部重复渲染。 */ -}}
+
+  <div class="article-content">
+    {{ .Content }}
+  </div>
+
+  {{ with .Params.tags }}
+  <div class="article-tags">
+    {{ range . }}<a class="tag" href="{{ "/tags/" | relURL }}{{ . | urlize }}/">#{{ . }}</a>{{ end }}
+  </div>
+  {{ end }}
+
+  {{- $related := slice -}}
+  {{- range where .Site.RegularPages "Section" .Section -}}
+    {{- if and (ne .Permalink $.Permalink) -}}
+      {{- $related = $related | append . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if gt (len $related) 0 -}}
+  <section class="related">
+    <h2>More guides</h2>
+    <div class="related-list">
+      {{- range first 4 $related -}}
+        <a href="{{ .Permalink }}">{{ .Title }}</a>
+      {{- end -}}
+    </div>
+  </section>
+  {{- end -}}
+
+  <nav class="article-nav">
+    {{ with .PrevInSection }}<a href="{{ .Permalink }}" class="page-btn">&larr; {{ .Title }}</a>{{ end }}
+    {{ with .NextInSection }}<a href="{{ .Permalink }}" class="page-btn">{{ .Title }} &rarr;</a>{{ end }}
+  </nav>
+</article>
+{{ end }}

@@ -1,0 +1,15 @@
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark">{{ .Site.Params.brandMark | default "85" }}</span>
+      <span>{{ .Site.Title }}</span>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="{{ "/resources/about/" | relURL }}">About</a>
+      <a href="{{ "/resources/verification-log/" | relURL }}">Verification log</a>
+      <a href="{{ "/resources/privacy/" | relURL }}">Privacy Policy</a>
+      <a href="{{ "/resources/terms/" | relURL }}">Terms of Use</a>
+    </nav>
+    <p class="copyright">&copy; {{ now.Year }} {{ .Site.Title }}. All rights reserved.</p>
+  </div>
+</footer>
