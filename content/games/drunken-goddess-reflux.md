@@ -32,7 +32,7 @@ The game went from a quiet indie launch to a phenomenon within two weeks: a peak
 | Players | Single-player |
 | Languages | 15, including English, Simplified and Traditional Chinese, Japanese and Korean |
 | Age ratings | USK 16 (violence, alcohol, tobacco, profanity); DJEUS 12 (legal drugs, inappropriate language, violence) |
-| Reception | Overwhelmingly Positive on Steam (96% of 15,427 reviews, checked 23 December 2026) |
+| Reception | Overwhelmingly Positive on Steam (96% positive at 15,427 reviews on 23 December; 56,141 reviews by 24 December 2026) |
 | Copies sold | 3 million (developer announcement, 20 December 2026) |
 | Endings | 11 in-game routes (10 tied to Steam achievements) |
 | Achievements | 35 (21 visible, 14 hidden; 4 rare) |
@@ -44,8 +44,13 @@ The game went from a quiet indie launch to a phenomenon within two weeks: a peak
 - [Drunken Goddess Reflux True Ending: Goddess Regained](/guides/drunken-goddess-reflux/true-ending/) — the Goddess Fragment chain, the Pukey Kiss fight and the two choices that split the true ending from Paradise Lost.
 - [How to Win in Drunken Goddess Reflux: Beginner Tips](/guides/drunken-goddess-reflux/beginner-guide/) — how a match works, the cards worth learning first, candles as lives and what to spend coins on.
 - [How to Get Past Level 3 in Drunken Goddess Reflux](/guides/drunken-goddess-reflux/level-3-guide/) — winning the three key matches, the Overkill requirement and the three exits from Level 3.
+- [Drunken Goddess Reflux Level 4: New Rules and How to Win](/guides/drunken-goddess-reflux/level-4/) — Femme's 108/138/168 limits, the 100% double-rule pool, Hangover, Femme's Blessing and the Astaquila fragment interaction.
+- [Drunken Goddess Reflux 99 Showdowns in Hell: Full Guide](/guides/drunken-goddess-reflux/99-showdowns/) — unlocking the postgame, the 300-coin start, skip prices, the full cap schedule and A Toast to Hell.
+- [Drunken Goddess Reflux Keys: How to Get All 3 and Use Them](/guides/drunken-goddess-reflux/keys/) — the Silver Key, Golden Key and Goddess Fragment, where each one hides and what the "two keys open, three keys close" note means.
+- [Drunken Goddess Reflux Cards: Every Card, Effect and Unlock](/guides/drunken-goddess-reflux/cards/) — all 12 cards, the soul-to-card unlock map, the 70/20/10 draw pool and the combos worth learning.
 - [Drunken Goddess Reflux Achievements: Hidden & Rare Guide](/guides/drunken-goddess-reflux/achievements/) — the 35 achievements by group, the 4 hidden exploration ones and the ten drinks.
 - [Drunken Goddess Reflux Parents Guide: Is It Safe for Kids?](/guides/drunken-goddess-reflux/parents-guide/) — the age ratings, the alcohol and vomiting on screen, and what each age group can handle.
+- [Drunken Goddess Reflux Not Launching? 0x11C7 and Crash Fixes](/guides/drunken-goddess-reflux/not-launching/) — fixing the Windows 11 Smart App Control block, the official 1.0.2 patch and Steam Deck freezes.
 
 ## How we cover this game
 
