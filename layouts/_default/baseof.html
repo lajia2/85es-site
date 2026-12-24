@@ -63,6 +63,10 @@
       {{- if gt .PageNumber 1 -}}{{- $robots = "noindex, follow" -}}{{- end -}}
     {{- end -}}
   {{- end -}}
+  {{- /* 薄 tag / category 归档页 noindex,follow（低价值页不索引但保留权重传递）；games 游戏 hub 保持 index */ -}}
+  {{- if or (eq $k "term") (eq $k "taxonomy") -}}
+    {{- if or (hasPrefix .RelPermalink "/tags/") (hasPrefix .RelPermalink "/categories/") -}}{{- $robots = "noindex, follow" -}}{{- end -}}
+  {{- end -}}
   {{- if eq $k "404" -}}{{- $robots = "noindex, nofollow" -}}{{- end -}}
 
   <title>{{ $fullTitle }}</title>

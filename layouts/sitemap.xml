@@ -2,7 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {{- $seen := slice -}}
 {{- range .Data.Pages -}}
-  {{- if and (not .Params.noindex) (not (in $seen .Permalink)) -}}
+  {{- /* tags / categories 归档页已 noindex，不再进 sitemap（避免 sitemap 与 noindex 冲突） */ -}}
+  {{- if and (not .Params.noindex) (not (in $seen .Permalink)) (not (hasPrefix .RelPermalink "/tags/")) (not (hasPrefix .RelPermalink "/categories/")) -}}
   {{- $seen = $seen | append .Permalink -}}
   {{- $prio := 0.5 -}}
   {{- $freq := "monthly" -}}
