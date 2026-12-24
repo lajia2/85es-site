@@ -8,6 +8,8 @@
 
   {{- $siteTitle := .Site.Title -}}
   {{- $siteDesc := .Site.Params.description -}}
+  {{- $byline := .Params.author | default "85ES Editorial Team" -}}
+  {{- if eq $byline $siteTitle -}}{{- $byline = "85ES Editorial Team" -}}{{- end -}}
   {{- $title := .Title -}}
   {{- $desc := .Description -}}
   {{- $isArticle := .IsPage -}}
@@ -65,7 +67,7 @@
 
   <title>{{ $fullTitle }}</title>
   <meta name="description" content="{{ $desc }}">
-  <meta name="author" content="{{ .Site.Params.author }}">
+  <meta name="author" content="{{ if $isArticle }}{{ $byline }}{{ else }}{{ .Site.Params.author }}{{ end }}">
   <meta name="robots" content="{{ $robots }}">
   <link rel="canonical" href="{{ .Permalink }}">
   {{- /* Search Console 验证：在 hugo.toml 的 params.googleSiteVerification 填入验证码即生效；也可用 DNS TXT 验证 */ -}}

@@ -1,4 +1,7 @@
 {{ define "main" }}
+{{- $isEditorial := or (eq .Section "guides") (eq .Section "best") -}}
+{{- $byline := .Params.author | default "85ES Editorial Team" -}}
+{{- if eq $byline .Site.Title -}}{{- $byline = "85ES Editorial Team" -}}{{- end -}}
 {{ partial "breadcrumbs.html" . }}
 <article class="article">
   <header class="article-head">
@@ -6,7 +9,7 @@
     <h1>{{ .Title }}</h1>
     <div class="article-meta">
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
-      {{ with .Params.author }}<span>by {{ . }}</span>{{ end }}
+      {{- if $isEditorial }}<span>by {{ $byline }}</span>{{ end }}
       {{ with .Params.updated }}<span>Updated {{ . }}</span>{{ end }}
     </div>
     {{- if or .Params.lastVerified .Params.platform .Params.version -}}
@@ -24,6 +27,16 @@
   <div class="article-content">
     {{ .Content }}
   </div>
+
+  {{- if $isEditorial }}
+  <aside class="article-author-box" aria-label="About the author">
+    <span class="author-mark" aria-hidden="true">85</span>
+    <div class="author-body">
+      <strong>{{ $byline }}</strong>
+      <p>Independent guide team covering new PC indie releases. Verdicts rest on official store pages and update notes, and player-measured figures are labelled as such. <a href="{{ "/resources/editorial-policy/" | relURL }}">How we verify guides</a> &middot; <a href="{{ "/resources/contact/" | relURL }}">Report a correction</a></p>
+    </div>
+  </aside>
+  {{- end }}
 
   {{ with .Params.tags }}
   <div class="article-tags">

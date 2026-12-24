@@ -18,7 +18,9 @@
   {{- if .File -}}{{- $coverRel = printf "static/images/covers/%s.png" .File.ContentBaseName -}}{{- end -}}
   {{- if and $coverRel (fileExists $coverRel) -}}{{- $cover = printf "/images/covers/%s.png" .File.ContentBaseName -}}{{- end -}}
   {{- with .Params.cover }}{{ $cover = . }}{{ end -}}
-  {{- $author := dict "@type" "Organization" "name" .Site.Title "url" .Site.Home.Permalink -}}
+  {{- $authorName := .Params.author | default "85ES Editorial Team" -}}
+  {{- if eq $authorName .Site.Title -}}{{- $authorName = "85ES Editorial Team" -}}{{- end -}}
+  {{- $author := dict "@type" "Organization" "name" $authorName "url" ("/resources/editorial-policy/" | absURL) -}}
   {{- $publisher := dict "@type" "Organization" "name" .Site.Title "url" .Site.Home.Permalink "logo" (dict "@type" "ImageObject" "url" $logoAbs) -}}
   {{- $article := dict "@type" "Article" "@id" (printf "%s#article" .Permalink) "isPartOf" (dict "@id" (printf "%s#website" .Site.Home.Permalink)) "mainEntityOfPage" .Permalink "headline" .Title "description" $desc "image" ($cover | absURL) "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "author" $author "publisher" $publisher "inLanguage" "en" -}}
   {{- if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") -}}
