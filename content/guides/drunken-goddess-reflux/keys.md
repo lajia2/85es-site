@@ -49,10 +49,10 @@ The fragment is not in the bar. It comes out of Femme, and only if you follow th
 2. **Enter the room.** After an Overkill win, the door behind the bar counter opens. During exploration, choose **"Enter the room"** for your first One-Night Stand.
 3. **Swallow Lustful Soul I.** After that first night, Lustful Soul I appears in the bar and costs 50 coins. Swallowing it is what unlocks the Asmoretto drink.
 4. **Order Asmoretto.** In a match, use Change to reroll the bottles until Asmoretto is offered, then drink it yourself. Community guides are consistent that the next card draw gives you **Pukey Kiss**.
-5. **Win a match in which you played Pukey Kiss.** At Lv.1 the card requires your current Intoxication to be at least 4 below your maximum — it gets easier as it levels up. It does not have to be the winning blow; you only have to win the match.
+5. **Win a match in which you played Pukey Kiss.** At Lv.1 the card requires your current Intoxication to be within 4 points of your maximum (Max − 4), and it gets easier as it levels up. It does not have to be the winning blow; you only have to win the match.
 6. **Pick it up.** When Femme pukes, the **Goddess Fragment** is spat out. Walk over and click it. It is not added to your inventory automatically.
 
-Two warnings about this chain. First, **never take a third One-Night Stand** while you are working toward the true ending — the third visit triggers the Lussuria bad ending and ends the run. Second, the fragment route depends on an Overkill win, so if you have already cleared Level 3 normally, you can still do it in Level 4; the window is Level 3 *or* Level 4, not both.
+Two warnings about this chain. First, **never take a third One-Night Stand** while you are working toward the true ending — the third visit triggers the Lussuria bad ending and ends the run. Second, the fragment route depends on an Overkill win, so if you have already cleared Level 3 normally, you can still do it in Level 4 — the route only needs one Overkill win, in either level.
 
 ## What the keys actually do at the stool
 

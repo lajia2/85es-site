@@ -94,7 +94,7 @@ The Level 4 rule pairs carry over intact, so the expensive combinations are stil
 - **Build a skip fund early.** Buy **Miser's Soul (50 coins)**, which doubles the coins you gain next round, and chase Overkill wins during Rounds 1 to 40 while Femme's cap is still small. The coin cap is 999, and hitting it early is what lets you jump the worst stretches later.
 - **Spend the skips around Rounds 75 to 94.** That is the last window where the 800-coin +10 jump is available, and it is where the difficulty curve is steepest. Do not arrive at Round 90 with 300 coins.
 - **Use Check and Demon's Blessing as the core pair.** The Overkill engine from the main game — Check to find the strong glass, Demon's Blessing to multiply it, Bell of Confusion to make Femme take two — is how you both win rounds and farm coins.
-- **Trigger Astaquila on purpose only in Rounds 1 to 17.** At those caps (6 to 31) the halving leaves a 2 to 8 ABV bottle, which is harmless, and the achievement unlock needs it to fire. Later, treat it as a threat.
+- **Trigger Astaquila on purpose only in Rounds 1 to 17.** At those caps the halved bottle is only a few ABV — community testing puts it at 2 to 8 — which is harmless, and the achievement unlock needs it to fire. Later, treat it as a threat.
 - **Remember Pukey Kiss ignores Brain Fog.** Every other card's threshold rises by +20 under Brain Fog; Pukey Kiss keeps its fixed "within 4 points of your maximum" requirement at Lv.1, which makes it the escape hatch from a bad rule turn.
 - **Do not rely on skips for Round 96 to 99.** There is no way past them. If you cannot win a single round at cap 230 to 258, spend a few runs farming player level and Virtue Souls first.
 

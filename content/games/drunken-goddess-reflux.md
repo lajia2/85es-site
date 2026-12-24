@@ -9,7 +9,7 @@ author: "85ES"
 cover: /images/screenshots/dgr-shot-00.webp
 coverAlt: "Femme Soule behind the bar with a glass in hand, scoreboard reading Femme 1 and You 29, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Drunken Goddess Reflux, WHO YOU / Alliance Arts)"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 platform: "PC (Windows)"
 ---
 
