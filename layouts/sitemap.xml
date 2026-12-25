@@ -2,8 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {{- $seen := slice -}}
 {{- range .Data.Pages -}}
+  {{- /* 严格 10 篇门槛：/games/<slug>/ 专区 <10 篇时不进 sitemap（与 noindex 一致） */ -}}
+  {{- $page := . -}}
+  {{- $lowGame := false -}}
+  {{- if hasPrefix $page.RelPermalink "/games/" -}}
+    {{- $slug := path.Base $page.RelPermalink -}}
+    {{- $prefix := printf "/guides/%s/" $slug -}}
+    {{- $gc := 0 -}}
+    {{- range .Site.RegularPages -}}
+      {{- if hasPrefix .RelPermalink $prefix -}}{{- $gc = add $gc 1 -}}{{- end -}}
+    {{- end -}}
+    {{- if lt $gc 10 -}}{{- $lowGame = true -}}{{- end -}}
+  {{- end -}}
   {{- /* tags / categories 归档页已 noindex，不再进 sitemap（避免 sitemap 与 noindex 冲突） */ -}}
-  {{- if and (not .Params.noindex) (not (in $seen .Permalink)) (not (hasPrefix .RelPermalink "/tags/")) (not (hasPrefix .RelPermalink "/categories/")) -}}
+  {{- if and (not .Params.noindex) (not (in $seen .Permalink)) (not $lowGame) (not (hasPrefix .RelPermalink "/tags/")) (not (hasPrefix .RelPermalink "/categories/")) -}}
   {{- $seen = $seen | append .Permalink -}}
   {{- $prio := 0.5 -}}
   {{- $freq := "monthly" -}}

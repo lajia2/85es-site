@@ -63,9 +63,20 @@
       {{- if gt .PageNumber 1 -}}{{- $robots = "noindex, follow" -}}{{- end -}}
     {{- end -}}
   {{- end -}}
-  {{- /* 薄 tag / category 归档页 noindex,follow（低价值页不索引但保留权重传递）；games 游戏 hub 保持 index */ -}}
+  {{- /* 薄 tag / category 归档页 noindex,follow（低价值页不索引但保留权重传递） */ -}}
   {{- if or (eq $k "term") (eq $k "taxonomy") -}}
     {{- if or (hasPrefix .RelPermalink "/tags/") (hasPrefix .RelPermalink "/categories/") -}}{{- $robots = "noindex, follow" -}}{{- end -}}
+  {{- end -}}
+  {{- /* 严格 10 篇门槛：/games/<slug>/ 专区对应攻略 <10 篇时 noindex,follow（保留 URL 不删，满 10 篇自动恢复 index） */ -}}
+  {{- $page := . -}}
+  {{- if hasPrefix $page.RelPermalink "/games/" -}}
+    {{- $slug := path.Base $page.RelPermalink -}}
+    {{- $prefix := printf "/guides/%s/" $slug -}}
+    {{- $gc := 0 -}}
+    {{- range .Site.RegularPages -}}
+      {{- if hasPrefix .RelPermalink $prefix -}}{{- $gc = add $gc 1 -}}{{- end -}}
+    {{- end -}}
+    {{- if lt $gc 10 -}}{{- $robots = "noindex, follow" -}}{{- end -}}
   {{- end -}}
   {{- if eq $k "404" -}}{{- $robots = "noindex, nofollow" -}}{{- end -}}
 
