@@ -51,6 +51,11 @@ The game went from a quiet indie launch to a phenomenon within two weeks: a peak
 - [Drunken Goddess Reflux Achievements: Hidden & Rare Guide](/guides/drunken-goddess-reflux/achievements/) — the 35 achievements by group, the 4 hidden exploration ones and the ten drinks.
 - [Drunken Goddess Reflux Parents Guide: Is It Safe for Kids?](/guides/drunken-goddess-reflux/parents-guide/) — the age ratings, the alcohol and vomiting on screen, and what each age group can handle.
 - [Drunken Goddess Reflux Not Launching? 0x11C7 and Crash Fixes](/guides/drunken-goddess-reflux/not-launching/) — fixing the Windows 11 Smart App Control block, the official 1.0.2 patch and Steam Deck freezes.
+- [Drunken Goddess Reflux Streaming Guidelines: What's Allowed](/guides/drunken-goddess-reflux/streaming-guidelines/) — official Alliance Arts rules on monetization, the opening-movie Content ID warning, spoiler labels and the free asset kit.
+- [Drunken Goddess Reflux Straight vs Strong: Which to Pick](/guides/drunken-goddess-reflux/straight-vs-strong/) — every Story Level and 99 Showdowns cap on both difficulties, XP curves and double-rule odds.
+- [Drunken Goddess Reflux Rules: All 15 Deceptions and Costs](/guides/drunken-goddess-reflux/all-rules/) — all 15 Femme Deceptions by level, 50/100/200/300c reroll costs and which rules to accept.
+- [Drunken Goddess Reflux Souls: 54 Types and What Persists](/guides/drunken-goddess-reflux/souls/) — all 54 souls, prices, spawn weights, permanent vs single-match effects and capacity unlocks.
+- [Drunken Goddess Reflux Levels 1-20: XP and Intoxication Caps](/guides/drunken-goddess-reflux/player-levels/) — the full 1–20 progression table, candle milestones, starting hand and soul capacity.
 
 ## How we cover this game
 
