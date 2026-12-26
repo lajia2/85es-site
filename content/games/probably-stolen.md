@@ -38,6 +38,7 @@ This hub collects our decision guides and first-week explainers. Every page is c
 - [Best Starting Profession in Probably Stolen](/guides/probably-stolen/best-starting-profession/) — gunsmith, chemist, water, fence or farmer, compared by risk and profit curve.
 - [Probably Stolen Rent Explained](/guides/probably-stolen/rent-explained/) — how the rent clock works and why buying out the shop is the real goal.
 - [7 Beginner Mistakes That Get You Raided in Probably Stolen](/guides/probably-stolen/beginner-mistakes/) — the traps that cost new shopkeepers their stock.
+- [Probably Stolen Radioactive Waste: How to Dump It for Good](/guides/probably-stolen/radioactive-waste/) — where the 3x4 barrels come from and the Dumping Grounds steps that actually remove one.
 
 ## How we cover this game
 

@@ -56,6 +56,9 @@ The game went from a quiet indie launch to a phenomenon within two weeks: a peak
 - [Drunken Goddess Reflux Rules: All 15 Deceptions and Costs](/guides/drunken-goddess-reflux/all-rules/) — all 15 Femme Deceptions by level, 50/100/200/300c reroll costs and which rules to accept.
 - [Drunken Goddess Reflux Souls: 54 Types and What Persists](/guides/drunken-goddess-reflux/souls/) — all 54 souls, prices, spawn weights, permanent vs single-match effects and capacity unlocks.
 - [Drunken Goddess Reflux Levels 1-20: XP and Intoxication Caps](/guides/drunken-goddess-reflux/player-levels/) — the full 1–20 progression table, candle milestones, starting hand and soul capacity.
+- [Drunken Goddess Reflux Music: DEMON'S SHOT and Voice Cast](/guides/drunken-goddess-reflux/music-voice-cast/) — Aiobahn +81, DEMONDICE, Nanahira, the official credits and Change the Mood tracks.
+- [Drunken Goddess Reflux Strongest Drinks: ABV and Bottle Pool](/guides/drunken-goddess-reflux/strongest-drinks/) — all 12 bottles ranked, the 45/45/5/5 pool, Astaquila maths and the 99 ABV cap.
+- [Drunken Goddess Reflux Patch Notes: 1.0.2 and 1.0.1 Changes](/guides/drunken-goddess-reflux/patch-notes/) — the 0x11C7 Smart App Control fix, Strong Astaquila rate and every quality-of-life addition.
 
 ## How we cover this game
 

@@ -43,6 +43,7 @@ This hub collects our explainers and walkthroughs for the game. Every page is ch
 - [Abyssal Lapidary Endings: How to Get Ending 2 (Auto-Save)](/guides/abyssal-lapidary/ending-2-guide/) — the coronation route, the Pigment Master's mark, the Perfumer scents and the 1.0.6 save fix.
 - [Is Abyssal Lapidary a Horror Game? What the Tags Say](/guides/abyssal-lapidary/is-it-a-horror-game/) — how scary it actually gets.
 - [Does Abyssal Lapidary Use AI? What Is Actually Confirmed](/guides/abyssal-lapidary/does-it-use-ai/) — what the store page and developer say.
+- [Abyssal Lapidary Gem Effects: Best Buffs and Debuffs Ranked](/guides/abyssal-lapidary/gem-effects/) — 84 known gem effects sorted by job, negative effects to avoid and scrap rules.
 
 ## How we cover this game
 
