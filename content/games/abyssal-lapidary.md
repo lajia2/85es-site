@@ -44,6 +44,7 @@ This hub collects our explainers and walkthroughs for the game. Every page is ch
 - [Is Abyssal Lapidary a Horror Game? What the Tags Say](/guides/abyssal-lapidary/is-it-a-horror-game/) — how scary it actually gets.
 - [Does Abyssal Lapidary Use AI? What Is Actually Confirmed](/guides/abyssal-lapidary/does-it-use-ai/) — what the store page and developer say.
 - [Abyssal Lapidary Gem Effects: Best Buffs and Debuffs Ranked](/guides/abyssal-lapidary/gem-effects/) — 84 known gem effects sorted by job, negative effects to avoid and scrap rules.
+- [Abyssal Lapidary Licences: How to Unlock the Auction](/guides/abyssal-lapidary/licences/) — all nine licences, reputation and 1.0.6 Guild dues, and the Quartz/Emerald/Sapphire auction rooms.
 
 ## How we cover this game
 

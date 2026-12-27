@@ -9,7 +9,7 @@ author: "85ES"
 cover: /images/screenshots/dgr-shot-00.webp
 coverAlt: "Femme Soule behind the bar with a glass in hand, scoreboard reading Femme 1 and You 29, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Drunken Goddess Reflux, WHO YOU / Alliance Arts)"
-lastVerified: 2026-12-24
+lastVerified: 2026-12-27
 platform: "PC (Windows)"
 ---
 
@@ -59,6 +59,9 @@ The game went from a quiet indie launch to a phenomenon within two weeks: a peak
 - [Drunken Goddess Reflux Music: DEMON'S SHOT and Voice Cast](/guides/drunken-goddess-reflux/music-voice-cast/) — Aiobahn +81, DEMONDICE, Nanahira, the official credits and Change the Mood tracks.
 - [Drunken Goddess Reflux Strongest Drinks: ABV and Bottle Pool](/guides/drunken-goddess-reflux/strongest-drinks/) — all 12 bottles ranked, the 45/45/5/5 pool, Astaquila maths and the 99 ABV cap.
 - [Drunken Goddess Reflux Patch Notes: 1.0.2 and 1.0.1 Changes](/guides/drunken-goddess-reflux/patch-notes/) — the 0x11C7 Smart App Control fix, Strong Astaquila rate and every quality-of-life addition.
+- [Drunken Goddess Reflux 99 Achievement: How to Hit 99 ABV](/guides/drunken-goddess-reflux/99-achievement/) — Greed Soul upgrades, Demon's Blessing stacking and the Triple shortcut.
+- [Drunken Goddess Reflux Steam Charts: Players, Sales, Price](/guides/drunken-goddess-reflux/steam-charts/) — 128,399 peak players, 3 million copies, review counts, $4.99 price and Deck status.
+- [Drunken Goddess Reflux Endings: No-Spoiler Checklist](/guides/drunken-goddess-reflux/endings-no-spoiler/) — all 11 routes, what to prepare and the safe collection order without plot reveals.
 
 ## How we cover this game
 
