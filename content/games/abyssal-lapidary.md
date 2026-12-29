@@ -9,7 +9,8 @@ author: "85ES"
 cover: /images/screenshots/al-shot-04.webp
 coverAlt: "Rough ore chunk surrounded by chisels, a hammer and jeweller tools on the Vermilion House workbench, official Steam screenshot"
 imageCredit: "Screenshot via Steam storefront (Abyssal Lapidary, Light Worm / XD)"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-29
+lastmod: 2026-12-29
 platform: "PC (Windows)"
 ---
 
@@ -45,6 +46,8 @@ This hub collects our explainers and walkthroughs for the game. Every page is ch
 - [Does Abyssal Lapidary Use AI? What Is Actually Confirmed](/guides/abyssal-lapidary/does-it-use-ai/) — what the store page and developer say.
 - [Abyssal Lapidary Gem Effects: Best Buffs and Debuffs Ranked](/guides/abyssal-lapidary/gem-effects/) — 84 known gem effects sorted by job, negative effects to avoid and scrap rules.
 - [Abyssal Lapidary Licences: How to Unlock the Auction](/guides/abyssal-lapidary/licences/) — all nine licences, reputation and 1.0.6 Guild dues, and the Quartz/Emerald/Sapphire auction rooms.
+- [Abyssal Lapidary Precious Metals: How to Get Gold and Silver](/guides/abyssal-lapidary/precious-metals/) — metal-bearing ore, loose chips, the Brush dust trick and the 100 g ring body.
+- [Can Gems Break in Abyssal Lapidary? Tool Tiers and Repairs](/guides/abyssal-lapidary/gem-breakage/) — hardness vs toughness, the two-tier rule, Crusher damage and repair tools.
 
 ## How we cover this game
 
