@@ -6,7 +6,7 @@ draft: false
 categories: ["Resources"]
 ---
 
-**Last updated:** December 24, 2026
+**Last updated:** December 30, 2026
 
 85ES publishes buy-or-pass coverage of new PC indie games. Because our pages are meant to help someone spend money on a game, the bar for accuracy is higher than a casual blog. This page explains who writes our guides and how a verdict is reached.
 
@@ -47,6 +47,10 @@ When the evidence is thin — very few reviews, no meaningful play time, or a ju
 Every guide shows a publication date, a last-verified date, and the game version or update it was checked against. The [Verification Log](/resources/verification-log/) records sources and checks.
 
 If a fact is wrong — a price, a patch note, a requirement — email [contact@85es.com](mailto:contact@85es.com) with the page and the detail. We check the source and correct the page, then note it in the log.
+
+## How We Use Research and Writing Tools
+
+Drafts and source checks may be prepared with the help of research and writing tools, then reviewed by the 85ES Editorial Team against the official sources and community references cited in each guide before publication. Tools do not decide our conclusions, and no page goes live without a factual and readability check. When a guide is revised for a new game version, we state what changed rather than refreshing the date alone.
 
 ## Advertising Independence
 
