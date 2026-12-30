@@ -18,10 +18,10 @@ disableHugoGeneratorInject = true
   gaTrackingID = "G-ZFVMPWPNE5"
   googleSiteVerification = ""
 
+# 12-30 AdSense「维护页面结构」整改：不再生成 tags/categories 归档 HTML；
+# /games/ 专区（真实游戏枢纽页）保留，sitemap URL 不变。
 [taxonomies]
   game = "games"
-  category = "categories"
-  tag = "tags"
 
 [outputs]
   home = ["HTML", "RSS"]

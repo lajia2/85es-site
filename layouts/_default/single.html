@@ -40,7 +40,7 @@
 
   {{ with .Params.tags }}
   <div class="article-tags">
-    {{ range . }}<a class="tag" href="{{ "/tags/" | relURL }}{{ . | urlize }}/">#{{ . }}</a>{{ end }}
+    {{ range . }}<span class="tag">#{{ . }}</span>{{ end }}
   </div>
   {{ end }}
 
