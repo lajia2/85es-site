@@ -1,7 +1,7 @@
 ---
 title: "OneShot SOLSTICE Password: Where to Enter It in NG+"
 description: "Find the SOLSTICE password in four ONESHOT_password image files and learn the three NG+ doors and terminals where this exact code is accepted."
-date: 2026-12-30
+date: 2026-12-31
 draft: false
 games: ["OneShot"]
 categories: ["Guides"]
@@ -48,7 +48,7 @@ Windows users sometimes look in `Documents\My Games\Oneshot` (where the progress
 
 ## Related codes in the same chapter
 
-`SOLSTICE` is a word; the other early-game locks are numeric. The Barrens cliff safe uses a six-digit code stored in `DOCUMENT.oneshot.txt`, covered in **OneShot Safe Code: DOCUMENT.oneshot.txt & How to Open It**, while the Refuge elevator security code `63014` comes from exposing the Weird Film. A consolidated list sits in **OneShot Random Passwords: PC, Safe and Elevator Codes**. To confirm that your loop actually started correctly, check the Strange Journal test in [OneShot Solstice: How to Start NG+ and Complete the Route](/guides/oneshot/solstice-route-hub/).
+`SOLSTICE` is a word; the other early-game locks are numeric. The Barrens cliff safe uses a six-digit code stored in `DOCUMENT.oneshot.txt`, covered in [OneShot Safe Code: DOCUMENT.oneshot.txt & How to Open It](/guides/oneshot/safe-code/), while the Refuge elevator security code `63014` comes from exposing the Weird Film. A consolidated list sits in [OneShot Random Passwords: PC, Safe and Elevator Codes](/guides/oneshot/random-passwords/). To confirm that your loop actually started correctly, check the Strange Journal test in [OneShot Solstice: How to Start NG+ and Complete the Route](/guides/oneshot/solstice-route-hub/).
 
 ## FAQ
 
@@ -72,7 +72,5 @@ In OneShot: World Machine Edition, the mock desktop makes the four image files s
 ## Quick verification before you type
 
 Check three things if the computer still refuses the word: that Niko is in a New Game Plus loop, that the keyboard layout is producing plain uppercase Latin letters, and that no trailing space was copied from a webpage. The door prompts accept the same eight letters, so once the starting computer opens you can carry that exact input forward to Refuge and the Countdown Room without hunting for additional files.
-
-Source and verification: our [Editorial Policy](/resources/editorial-policy/) explains how community references are checked against official storefront facts, and our [Copyright & Image Use Notice](/resources/copyright/) covers the Steam screenshots used on this page.
 
 *Source note (verified 30 December 2026): four-file `SOLSTICE` clue and the Refuge metal-door / Countdown Room door reuse from the OneShot wiki puzzle reference and the Steam community Solstice walkthrough, verified 30 December 2026; official save behaviour from the Steam storefront (app 420530). Codes are community-documented; check the in-game prompts on your version.*

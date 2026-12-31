@@ -1,7 +1,7 @@
 ---
 title: "OneShot Solstice: How to Start NG+ and Complete the Route"
 description: "How to start OneShot Solstice: finish a run, delete the progress file or use the Clock Room bed, then follow the Barrens to Refuge route and the lock points."
-date: 2026-12-30
+date: 2026-12-31
 draft: false
 games: ["OneShot"]
 categories: ["Guides"]
@@ -87,5 +87,11 @@ Source and verification: our [Editorial Policy](/resources/editorial-policy/) ex
 ## Solstice code guide
 
 - [OneShot SOLSTICE Password: Where to Enter It in NG+](/guides/oneshot/solstice-password/) — the four `ONESHOT_password` image files and every door that takes `SOLSTICE`.
+
+## Codes and the Barrens safe
+
+- [OneShot Random Passwords: PC, Safe and Elevator Codes](/guides/oneshot/random-passwords/) — fixed versus random codes across both loops.
+- [OneShot Safe Code: DOCUMENT.oneshot.txt & How to Open It](/guides/oneshot/safe-code/) — six-digit safe note and its NG+ abridgement.
+- [OneShot Safe Location & Dial: Where It Is & How to Turn](/guides/oneshot/safe-location-dial/) — cliff landmark and dial operation.
 
 *Source note (verified 30 December 2026): official platform, release date and save-on-window-close behaviour from the Steam storefront (app 420530); NG+ entry check, chapter order, password files, minecart and reset bed from the Solstice Steam community walkthrough and OneShot wiki puzzle pages, cross-checked 30 December 2026. In-game text takes precedence where a localised edition differs.*
