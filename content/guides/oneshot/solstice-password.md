@@ -1,7 +1,7 @@
 ---
 title: "OneShot SOLSTICE Password: Where to Enter It in NG+"
 description: "Find the SOLSTICE password in four ONESHOT_password image files and learn the three NG+ doors and terminals where this exact code is accepted."
-date: 2026-12-31
+date: 2027-01-01
 draft: false
 games: ["OneShot"]
 categories: ["Guides"]

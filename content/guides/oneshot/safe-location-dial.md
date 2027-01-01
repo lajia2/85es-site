@@ -1,7 +1,7 @@
 ---
 title: "OneShot Safe Location & Dial: Where It Is & How to Turn"
 description: "Locate the Barrens cliff safe between the ocean and the lookout, and follow the dial interaction step by step without mixing up the code source."
-date: 2026-12-31
+date: 2027-01-01
 draft: false
 games: ["OneShot"]
 categories: ["Guides"]
@@ -41,7 +41,7 @@ The interaction is a dial, not a keyboard prompt. Select the safe, then use the 
 
 Inside the safe is the **Gas Mask**, which lets Niko push past the hazardous stretch beyond the cliff, and in NG+ the route also ties the safe to the Strange Journal clue. That makes this a required stop rather than an optional side chest. If the document itself looks suspiciously short in NG+, that is expected — [OneShot Safe Code: DOCUMENT.oneshot.txt & How to Open It](/guides/oneshot/safe-code/) explains the first-run versus NG+ note formats.
 
-Later, the Solstice route adds a different kind of environmental interaction at the mine entrance: standing on a clover and inspecting the Glowing Journal. **OneShot Minecart Guide: Glowing Journal & Missed It Fix** covers that trigger and what happens if you leave Barrens without taking the cart.
+Later, the Solstice route adds a different kind of environmental interaction at the mine entrance: standing on a clover and inspecting the Glowing Journal. [OneShot Minecart Guide: Glowing Journal & Missed It Fix](/guides/oneshot/minecart-guide/) covers that trigger and what happens if you leave Barrens without taking the cart.
 
 ## FAQ
 

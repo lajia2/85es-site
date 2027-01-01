@@ -1,7 +1,7 @@
 ---
 title: "OneShot Solstice: How to Start NG+ and Complete the Route"
 description: "How to start OneShot Solstice: finish a run, delete the progress file or use the Clock Room bed, then follow the Barrens to Refuge route and the lock points."
-date: 2026-12-31
+date: 2027-01-01
 draft: false
 games: ["OneShot"]
 categories: ["Guides"]
@@ -50,7 +50,7 @@ Solstice is not a separate menu option. It is a set of extra rooms and events at
 
 ## Where to go next
 
-Start with the exact password locations in [OneShot SOLSTICE Password: Where to Enter It in NG+](/guides/oneshot/solstice-password/) before you touch the starting computer. If you are stuck on the mine entrance, **OneShot Minecart Guide: Glowing Journal & Missed It Fix** covers the clover trigger and the recovery rule. For the wider ending picture, see **OneShot Endings Explained: Sun vs Home & Solstice True End**.
+Start with the exact password locations in [OneShot SOLSTICE Password: Where to Enter It in NG+](/guides/oneshot/solstice-password/) before you touch the starting computer. If you are stuck on the mine entrance, [OneShot Minecart Guide: Glowing Journal & Missed It Fix](/guides/oneshot/minecart-guide/) covers the clover trigger and the recovery rule. For the wider ending picture, see **OneShot Endings Explained: Sun vs Home & Solstice True End**.
 
 ## Frequently asked questions
 
@@ -80,8 +80,6 @@ Three small details confirm that the game has registered a New Game Plus state b
 
 Keeping this order avoids the single most common frustration: doing every Barrens errand correctly but sailing away before the clover trigger, then having to spend a reset bed or a file deletion to get back.
 
-Source and verification: our [Editorial Policy](/resources/editorial-policy/) explains how community references are checked against official storefront facts, and our [Copyright & Image Use Notice](/resources/copyright/) covers the Steam screenshots used on this page.
-
 ## Guides in this cluster
 
 ## Solstice code guide
@@ -93,5 +91,11 @@ Source and verification: our [Editorial Policy](/resources/editorial-policy/) ex
 - [OneShot Random Passwords: PC, Safe and Elevator Codes](/guides/oneshot/random-passwords/) — fixed versus random codes across both loops.
 - [OneShot Safe Code: DOCUMENT.oneshot.txt & How to Open It](/guides/oneshot/safe-code/) — six-digit safe note and its NG+ abridgement.
 - [OneShot Safe Location & Dial: Where It Is & How to Turn](/guides/oneshot/safe-location-dial/) — cliff landmark and dial operation.
+
+## Minecart, battery and reset
+
+- [OneShot Minecart Guide: Glowing Journal & Missed It Fix](/guides/oneshot/minecart-guide/) — clover summon and the boat-departure recovery rule.
+- [OneShot NG+ Battery: Charged Battery Steps for Cedric](/guides/oneshot/ng-plus-battery/) — Lens and charging chain, plus the generator-sparing branch.
+- [OneShot Solstice Reset: Save File & Clock Room Bed](/guides/oneshot/solstice-reset/) — file deletion versus the Countdown Room bed.
 
 *Source note (verified 30 December 2026): official platform, release date and save-on-window-close behaviour from the Steam storefront (app 420530); NG+ entry check, chapter order, password files, minecart and reset bed from the Solstice Steam community walkthrough and OneShot wiki puzzle pages, cross-checked 30 December 2026. In-game text takes precedence where a localised edition differs.*
