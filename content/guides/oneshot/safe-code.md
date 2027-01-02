@@ -1,7 +1,7 @@
 ---
 title: "OneShot Safe Code: DOCUMENT.oneshot.txt & How to Open It"
 description: "Where to find the six-digit safe code in DOCUMENT.oneshot.txt, why the NG+ note is shorter, and what the Barrens cliff safe gives Niko in the Solstice route."
-date: 2027-01-01
+date: 2027-01-02
 draft: false
 games: ["OneShot"]
 categories: ["Guides"]

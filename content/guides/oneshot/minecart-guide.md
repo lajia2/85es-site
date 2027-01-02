@@ -1,7 +1,7 @@
 ---
 title: "OneShot Minecart Guide: Glowing Journal & Missed It Fix"
 description: "How to summon the OneShot Solstice minecart with the Glowing Journal on the clover, and how to recover the run if you already left Barrens by boat."
-date: 2027-01-01
+date: 2027-01-02
 draft: false
 games: ["OneShot"]
 categories: ["Guides"]
@@ -45,7 +45,7 @@ The bed reset is specifically documented for players who started NG+ and left Ba
 
 ## What follows in the mines
 
-Prototype is not the same robot as Prophetbot in Barrens; the Deep Mines robot is the earlier prototype, and finding him is the trigger for the Solstice route. **OneShot Proto: Find the Deep Mines Robot in Solstice** explains how to reach him and what his request unlocks. His memory puzzle leads directly into the Residence Tracker layout described in **OneShot Residence Tracker: How to Arrange the Room Layout**.
+Prototype is not the same robot as Prophetbot in Barrens; the Deep Mines robot is the earlier prototype, and finding him is the trigger for the Solstice route. [OneShot Proto: Find the Deep Mines Robot in Solstice](/guides/oneshot/proto-deep-mines/) explains how to reach him and what his request unlocks. His memory puzzle leads directly into the Residence Tracker layout described in [OneShot Residence Tracker: How to Arrange the Room Layout](/guides/oneshot/residence-tracker/).
 
 ## FAQ
 
@@ -69,7 +69,5 @@ The clover summon is available as soon as Niko can reach the mine entrance in a 
 ## Why the boat departure is a separate mistake
 
 The boat out of Barrens is the normal first-playthrough route to Glen. In NG+, taking it before the minecart does not crash or corrupt the save; it simply carries Niko into the next region while leaving the Solstice mine branch untriggered. Because the Countdown Room bed exists to rewind that specific situation, the game expects some players to notice their missed detour only after arriving in Glen. Use the bed rather than deleting the save if you want to keep your existing achievements and item history.
-
-Source and verification: our [Editorial Policy](/resources/editorial-policy/) explains how community references are checked against official storefront facts, and our [Copyright & Image Use Notice](/resources/copyright/) covers the Steam screenshots used on this page.
 
 *Source note (verified 30 December 2026): clover-and-journal summon condition, boat-departure reset rule and Prototype lock point from the Steam community Solstice walkthrough and OneShot wiki puzzle/Solstice pages, verified 30 December 2026. In-game visuals take precedence.*

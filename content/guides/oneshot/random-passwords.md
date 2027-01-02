@@ -1,7 +1,7 @@
 ---
 title: "OneShot Random Passwords: PC, Safe and Elevator Codes"
 description: "A single table of every OneShot code across the first run and Solstice: the random PC number, SOLSTICE, the six-digit safe code and the 63014 elevator film trick."
-date: 2027-01-01
+date: 2027-01-02
 draft: false
 games: ["OneShot"]
 categories: ["Guides"]

@@ -1,7 +1,7 @@
 ---
 title: "OneShot Solstice Reset: Save File & Clock Room Bed"
 description: "Two ways to reset a OneShot Solstice run: delete save_progress.oneshot for a fresh NG+ loop, or sleep in the Countdown Room bed to recover a loop that left Barrens."
-date: 2027-01-01
+date: 2027-01-02
 draft: false
 games: ["OneShot"]
 categories: ["Guides"]

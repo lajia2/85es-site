@@ -1,7 +1,7 @@
 ---
 title: "OneShot Safe Location & Dial: Where It Is & How to Turn"
 description: "Locate the Barrens cliff safe between the ocean and the lookout, and follow the dial interaction step by step without mixing up the code source."
-date: 2027-01-01
+date: 2027-01-02
 draft: false
 games: ["OneShot"]
 categories: ["Guides"]

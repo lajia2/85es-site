@@ -1,7 +1,7 @@
 ---
 title: "OneShot Solstice: How to Start NG+ and Complete the Route"
 description: "How to start OneShot Solstice: finish a run, delete the progress file or use the Clock Room bed, then follow the Barrens to Refuge route and the lock points."
-date: 2027-01-01
+date: 2027-01-02
 draft: false
 games: ["OneShot"]
 categories: ["Guides"]
@@ -97,5 +97,11 @@ Keeping this order avoids the single most common frustration: doing every Barren
 - [OneShot Minecart Guide: Glowing Journal & Missed It Fix](/guides/oneshot/minecart-guide/) — clover summon and the boat-departure recovery rule.
 - [OneShot NG+ Battery: Charged Battery Steps for Cedric](/guides/oneshot/ng-plus-battery/) — Lens and charging chain, plus the generator-sparing branch.
 - [OneShot Solstice Reset: Save File & Clock Room Bed](/guides/oneshot/solstice-reset/) — file deletion versus the Countdown Room bed.
+
+## Deep Mines and puzzle order
+
+- [OneShot Proto: Find the Deep Mines Robot in Solstice](/guides/oneshot/proto-deep-mines/) — reaching Prototype and the route lock.
+- [OneShot Residence Tracker: How to Arrange the Room Layout](/guides/oneshot/residence-tracker/) — district layout clue and backup terminal.
+- [OneShot Solstice Puzzles: Key Solutions and Chapter Order](/guides/oneshot/solstice-puzzles/) — chapter-ordered puzzle index.
 
 *Source note (verified 30 December 2026): official platform, release date and save-on-window-close behaviour from the Steam storefront (app 420530); NG+ entry check, chapter order, password files, minecart and reset bed from the Solstice Steam community walkthrough and OneShot wiki puzzle pages, cross-checked 30 December 2026. In-game text takes precedence where a localised edition differs.*

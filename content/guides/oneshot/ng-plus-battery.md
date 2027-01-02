@@ -1,7 +1,7 @@
 ---
 title: "OneShot NG+ Battery: Charged Battery Steps for Cedric"
 description: "Build the Charged Battery in OneShot NG+ from the Lens and the battery, and learn the alternative branch that lets you skip pulling Glen's generator battery."
-date: 2027-01-01
+date: 2027-01-02
 draft: false
 games: ["OneShot"]
 categories: ["Guides"]
